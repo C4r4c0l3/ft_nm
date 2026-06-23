@@ -1,0 +1,11 @@
+cd dup32
+docker build -t dup32 .
+# create a throw‑away container from the image
+docker create --name dup32_temp dup32
+
+# copy the file out
+docker cp dup32_temp:/demo32 ./demo32    # now ./demo32 is on your host
+
+# clean up the temp container
+docker rm dup32_temp
+

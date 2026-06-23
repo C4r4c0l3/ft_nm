@@ -1,0 +1,8 @@
+Comparing ../../ft_nm ↔ /usr/bin/nm
+Target: test.o
+
+===== mismatch for -g =====
+--- /tmp/tmp.IEn6TBuqao	2025-07-16 18:08:10.320229388 +0200
++++ /tmp/tmp.8um5OSiaWh	2025-07-16 18:08:10.320229388 +0200
+@@ -1 +0,0 @@
+-0000000000000015 N main

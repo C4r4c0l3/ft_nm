@@ -1,0 +1,3 @@
+linker choose strong over weak when linking foo.
+when  we compile with weak only, nm shows foo object as V.
+When we compile with weak & strong, nm shows foo object as D

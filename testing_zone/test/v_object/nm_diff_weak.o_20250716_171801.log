@@ -1,0 +1,9 @@
+Comparing ../../ft_nm ↔ /usr/bin/nm
+Target: weak.o
+
+===== mismatch for (no flags) =====
+--- /tmp/tmp.NxAHEDalod	2025-07-16 17:18:01.722787215 +0200
++++ /tmp/tmp.DnmIBspx9c	2025-07-16 17:18:01.726787277 +0200
+@@ -1 +1 @@
+-0000000000000000 V foo
++                 V foo

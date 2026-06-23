@@ -1,0 +1,13 @@
+g++ -std=c++17 -fPIC -shared plugA.cpp -o libA.so      # builds plugin A
+g++ -std=c++17 -fPIC -shared plugB.cpp -o libB.so      # builds plugin B
+g++ -std=c++17 main.cpp -ldl -o host
+
+# Look only at gadget_counter in one plugin object:
+nm -C --defined-only libA.so | grep gadget_counter
+#→ 0000000000004010 u gadget_counter        <-- ***the unique flag***
+
+# Run the host; both plugins share the single counter
+./host
+#→ A sees gadget_counter = 1
+#→ B sees gadget_counter = 2
+
